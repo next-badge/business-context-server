@@ -1,0 +1,12 @@
+{
+  // Business Context server: read-only MCP over HTTPS for one private GitHub repository.
+  // Settings live in Cloudflare as secrets (GITHUB_TOKEN, GITHUB_REPO, ACCESS_KEY, and
+  // optionally GITHUB_BRANCH), never in this file. See MEMBER-SETUP.md.
+  "name": "business-context",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  // Keep any variable the member adds in the dashboard when the Worker is deployed again.
+  "keep_vars": true,
+  "observability": { "enabled": true }
+}

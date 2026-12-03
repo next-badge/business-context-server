@@ -1,0 +1,4 @@
+GITHUB_TOKEN=paste-your-github-token-here
+GITHUB_REPO=your-github-name/your-brain-repo
+ACCESS_KEY=leave-this-the-check-page-makes-you-one
+# GITHUB_BRANCH=main
